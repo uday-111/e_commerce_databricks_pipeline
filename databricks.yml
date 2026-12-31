@@ -1,0 +1,10 @@
+bundle:
+  name: orders_data_pipeline
+
+workspace:
+  host: https://your-workspace-url
+
+targets:
+  dev:
+    mode: development
+    default: true
