@@ -1,8 +1,8 @@
 bundle:
   name: orders_data_pipeline
 
-workspace:
-  host: https://your-workspace-url
+include:
+  - resources/*.yml
 
 targets:
   dev:
